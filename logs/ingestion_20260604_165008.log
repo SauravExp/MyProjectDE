@@ -1,0 +1,260 @@
+2026-06-04 16:50:08,023 - INFO - ================================================================================
+2026-06-04 16:50:08,023 - INFO - DATA INGESTION PIPELINE STARTED
+2026-06-04 16:50:08,023 - INFO - Start Time: 2026-06-04 16:50:08
+2026-06-04 16:50:08,024 - INFO - Data Directory: D:\DATA-ENGINEERING CLASS\MyProjectDE\data
+2026-06-04 16:50:08,024 - INFO - Log Directory: D:\DATA-ENGINEERING CLASS\MyProjectDE\logs
+2026-06-04 16:50:08,024 - INFO - Database: 192.168.234.159:5445/dengineerc
+2026-06-04 16:50:08,025 - INFO - ================================================================================
+2026-06-04 16:50:08,025 - INFO - CSV files found: ['accounts.csv', 'branches.csv', 'customers.csv', 'transactions.csv']
+2026-06-04 16:50:08,025 - INFO - 
+----------------------------------------
+2026-06-04 16:50:08,026 - INFO - CURRENT TABLE STATUS (BEFORE TRUNCATION):
+2026-06-04 16:50:08,026 - INFO - ----------------------------------------
+2026-06-04 16:50:08,072 - INFO -   bronze.accounts_raw: 0 rows
+2026-06-04 16:50:08,101 - INFO -   bronze.customers_raw: 0 rows
+2026-06-04 16:50:08,130 - INFO -   bronze.branches_raw: 0 rows
+2026-06-04 16:50:08,162 - INFO -   bronze.transactions_raw: 0 rows
+2026-06-04 16:50:08,162 - INFO - 
+----------------------------------------
+2026-06-04 16:50:08,163 - INFO - TRUNCATING TABLES...
+2026-06-04 16:50:08,163 - INFO - ----------------------------------------
+2026-06-04 16:50:08,202 - INFO -   [OK] Truncated: bronze.transactions_raw
+2026-06-04 16:50:08,213 - INFO -   [OK] Truncated: bronze.accounts_raw
+2026-06-04 16:50:08,222 - INFO -   [OK] Truncated: bronze.customers_raw
+2026-06-04 16:50:08,234 - INFO -   [OK] Truncated: bronze.branches_raw
+2026-06-04 16:50:08,234 - INFO - Truncation completed
+2026-06-04 16:50:08,235 - INFO - 
+================================================================================
+2026-06-04 16:50:08,235 - INFO - STARTING DATA INGESTION
+2026-06-04 16:50:08,235 - INFO - ================================================================================
+2026-06-04 16:50:08,236 - INFO - ================================================================================
+2026-06-04 16:50:08,236 - INFO - STARTING INGESTION: bronze.accounts_raw
+2026-06-04 16:50:08,236 - INFO - Source File: accounts.csv
+2026-06-04 16:50:08,236 - INFO - Start Time: 2026-06-04 16:50:08
+2026-06-04 16:50:08,236 - INFO - --------------------------------------------------------------------------------
+2026-06-04 16:50:08,237 - INFO - File path: D:\DATA-ENGINEERING CLASS\MyProjectDE\data\accounts.csv
+2026-06-04 16:50:08,237 - INFO - File size: 0.78 MB
+2026-06-04 16:50:08,237 - INFO - Reading CSV file...
+2026-06-04 16:50:08,287 - INFO - CSV Read: 14,000 rows, 9 columns
+2026-06-04 16:50:08,288 - INFO - Columns: account_id, account_number, customer_id, branch_id, account_type, account_status, opened_date, current_balance, source_file
+2026-06-04 16:50:08,331 - INFO - Autocommit mode enabled
+2026-06-04 16:50:08,350 - INFO - Starting batch insert with 14000 rows...
+2026-06-04 16:50:08,404 - INFO -   Progress: Inserted 1,000/14,000 rows (7.1%)
+2026-06-04 16:50:08,451 - INFO -   Progress: Inserted 2,000/14,000 rows (14.3%)
+2026-06-04 16:50:08,499 - INFO -   Progress: Inserted 3,000/14,000 rows (21.4%)
+2026-06-04 16:50:08,560 - INFO -   Progress: Inserted 4,000/14,000 rows (28.6%)
+2026-06-04 16:50:08,615 - INFO -   Progress: Inserted 5,000/14,000 rows (35.7%)
+2026-06-04 16:50:08,673 - INFO -   Progress: Inserted 6,000/14,000 rows (42.9%)
+2026-06-04 16:50:08,738 - INFO -   Progress: Inserted 7,000/14,000 rows (50.0%)
+2026-06-04 16:50:08,799 - INFO -   Progress: Inserted 8,000/14,000 rows (57.1%)
+2026-06-04 16:50:08,859 - INFO -   Progress: Inserted 9,000/14,000 rows (64.3%)
+2026-06-04 16:50:08,922 - INFO -   Progress: Inserted 10,000/14,000 rows (71.4%)
+2026-06-04 16:50:08,983 - INFO -   Progress: Inserted 11,000/14,000 rows (78.6%)
+2026-06-04 16:50:09,045 - INFO -   Progress: Inserted 12,000/14,000 rows (85.7%)
+2026-06-04 16:50:09,114 - INFO -   Progress: Inserted 13,000/14,000 rows (92.9%)
+2026-06-04 16:50:09,184 - INFO -   Progress: Inserted 14,000/14,000 rows (100.0%)
+2026-06-04 16:50:09,185 - INFO - Verifying final row count...
+2026-06-04 16:50:09,228 - INFO - --------------------------------------------------------------------------------
+2026-06-04 16:50:09,229 - INFO - [SUCCESS] INGESTION COMPLETE: bronze.accounts_raw
+2026-06-04 16:50:09,230 - INFO -    Rows read from CSV: 14,000
+2026-06-04 16:50:09,230 - INFO -    Rows inserted: 14,000
+2026-06-04 16:50:09,230 - INFO -    Final DB count: 14,000
+2026-06-04 16:50:09,231 - INFO -    Duration: 0.95 seconds
+2026-06-04 16:50:09,231 - INFO -    Speed: 14746 rows/second
+2026-06-04 16:50:09,231 - INFO - ================================================================================
+2026-06-04 16:50:09,242 - INFO - ================================================================================
+2026-06-04 16:50:09,243 - INFO - STARTING INGESTION: bronze.customers_raw
+2026-06-04 16:50:09,245 - INFO - Source File: customers.csv
+2026-06-04 16:50:09,245 - INFO - Start Time: 2026-06-04 16:50:09
+2026-06-04 16:50:09,246 - INFO - --------------------------------------------------------------------------------
+2026-06-04 16:50:09,247 - INFO - File path: D:\DATA-ENGINEERING CLASS\MyProjectDE\data\customers.csv
+2026-06-04 16:50:09,247 - INFO - File size: 0.12 MB
+2026-06-04 16:50:09,248 - INFO - Reading CSV file...
+2026-06-04 16:50:09,287 - INFO - CSV Read: 1,001 rows, 12 columns
+2026-06-04 16:50:09,287 - INFO - Columns: customer_id, customer_code, full_name, gender, date_of_birth, email, phone_number, city, kyc_status, created_at, updated_at, source_file
+2026-06-04 16:50:09,299 - WARNING - Null values found: {'full_name': 1, 'gender': 258, 'email': 84}
+2026-06-04 16:50:09,350 - INFO - Autocommit mode enabled
+2026-06-04 16:50:09,354 - INFO - Starting batch insert with 1001 rows...
+2026-06-04 16:50:09,445 - INFO -   Progress: Inserted 1,000/1,001 rows (99.9%)
+2026-06-04 16:50:09,448 - INFO -   Progress: Inserted 1,001/1,001 rows (100.0%)
+2026-06-04 16:50:09,449 - INFO - Verifying final row count...
+2026-06-04 16:50:09,500 - INFO - --------------------------------------------------------------------------------
+2026-06-04 16:50:09,501 - INFO - [SUCCESS] INGESTION COMPLETE: bronze.customers_raw
+2026-06-04 16:50:09,501 - INFO -    Rows read from CSV: 1,001
+2026-06-04 16:50:09,502 - INFO -    Rows inserted: 1,001
+2026-06-04 16:50:09,502 - INFO -    Final DB count: 1,001
+2026-06-04 16:50:09,502 - INFO -    Duration: 0.21 seconds
+2026-06-04 16:50:09,503 - INFO -    Speed: 4836 rows/second
+2026-06-04 16:50:09,503 - INFO - ================================================================================
+2026-06-04 16:50:09,511 - INFO - ================================================================================
+2026-06-04 16:50:09,512 - INFO - STARTING INGESTION: bronze.branches_raw
+2026-06-04 16:50:09,512 - INFO - Source File: branches.csv
+2026-06-04 16:50:09,512 - INFO - Start Time: 2026-06-04 16:50:09
+2026-06-04 16:50:09,513 - INFO - --------------------------------------------------------------------------------
+2026-06-04 16:50:09,514 - INFO - File path: D:\DATA-ENGINEERING CLASS\MyProjectDE\data\branches.csv
+2026-06-04 16:50:09,514 - INFO - File size: 0.00 MB
+2026-06-04 16:50:09,514 - INFO - Reading CSV file...
+2026-06-04 16:50:09,538 - INFO - CSV Read: 4 rows, 6 columns
+2026-06-04 16:50:09,538 - INFO - Columns: branch_id, branch_code, branch_name, city, province, source_file
+2026-06-04 16:50:09,587 - INFO - Autocommit mode enabled
+2026-06-04 16:50:09,588 - INFO - Starting batch insert with 4 rows...
+2026-06-04 16:50:09,593 - INFO -   Progress: Inserted 4/4 rows (100.0%)
+2026-06-04 16:50:09,595 - INFO - Verifying final row count...
+2026-06-04 16:50:09,626 - INFO - --------------------------------------------------------------------------------
+2026-06-04 16:50:09,627 - INFO - [SUCCESS] INGESTION COMPLETE: bronze.branches_raw
+2026-06-04 16:50:09,628 - INFO -    Rows read from CSV: 4
+2026-06-04 16:50:09,629 - INFO -    Rows inserted: 4
+2026-06-04 16:50:09,629 - INFO -    Final DB count: 4
+2026-06-04 16:50:09,630 - INFO -    Duration: 0.08 seconds
+2026-06-04 16:50:09,630 - INFO -    Speed: 48 rows/second
+2026-06-04 16:50:09,631 - INFO - ================================================================================
+2026-06-04 16:50:09,636 - INFO - ================================================================================
+2026-06-04 16:50:09,636 - INFO - STARTING INGESTION: bronze.transactions_raw
+2026-06-04 16:50:09,637 - INFO - Source File: transactions.csv
+2026-06-04 16:50:09,637 - INFO - Start Time: 2026-06-04 16:50:09
+2026-06-04 16:50:09,637 - INFO - --------------------------------------------------------------------------------
+2026-06-04 16:50:09,638 - INFO - File path: D:\DATA-ENGINEERING CLASS\MyProjectDE\data\transactions.csv
+2026-06-04 16:50:09,638 - INFO - File size: 9.52 MB
+2026-06-04 16:50:09,639 - INFO - Reading CSV file...
+2026-06-04 16:50:10,298 - INFO - CSV Read: 100,001 rows, 11 columns
+2026-06-04 16:50:10,299 - INFO - Columns: transaction_id, transaction_reference, account_id, transaction_date, transaction_type, amount, currency, channel, merchant_name, created_at, source_file
+2026-06-04 16:50:10,520 - WARNING - Null values found: {'channel': 16465, 'merchant_name': 16709}
+2026-06-04 16:50:10,576 - INFO - Autocommit mode enabled
+2026-06-04 16:50:10,960 - INFO - Starting batch insert with 100001 rows...
+2026-06-04 16:50:11,055 - INFO -   Progress: Inserted 1,000/100,001 rows (1.0%)
+2026-06-04 16:50:11,152 - INFO -   Progress: Inserted 2,000/100,001 rows (2.0%)
+2026-06-04 16:50:11,238 - INFO -   Progress: Inserted 3,000/100,001 rows (3.0%)
+2026-06-04 16:50:11,313 - INFO -   Progress: Inserted 4,000/100,001 rows (4.0%)
+2026-06-04 16:50:11,394 - INFO -   Progress: Inserted 5,000/100,001 rows (5.0%)
+2026-06-04 16:50:11,486 - INFO -   Progress: Inserted 6,000/100,001 rows (6.0%)
+2026-06-04 16:50:11,578 - INFO -   Progress: Inserted 7,000/100,001 rows (7.0%)
+2026-06-04 16:50:11,663 - INFO -   Progress: Inserted 8,000/100,001 rows (8.0%)
+2026-06-04 16:50:11,747 - INFO -   Progress: Inserted 9,000/100,001 rows (9.0%)
+2026-06-04 16:50:11,828 - INFO -   Progress: Inserted 10,000/100,001 rows (10.0%)
+2026-06-04 16:50:11,907 - INFO -   Progress: Inserted 11,000/100,001 rows (11.0%)
+2026-06-04 16:50:11,990 - INFO -   Progress: Inserted 12,000/100,001 rows (12.0%)
+2026-06-04 16:50:12,069 - INFO -   Progress: Inserted 13,000/100,001 rows (13.0%)
+2026-06-04 16:50:12,149 - INFO -   Progress: Inserted 14,000/100,001 rows (14.0%)
+2026-06-04 16:50:12,230 - INFO -   Progress: Inserted 15,000/100,001 rows (15.0%)
+2026-06-04 16:50:12,300 - INFO -   Progress: Inserted 16,000/100,001 rows (16.0%)
+2026-06-04 16:50:12,486 - INFO -   Progress: Inserted 17,000/100,001 rows (17.0%)
+2026-06-04 16:50:12,754 - INFO -   Progress: Inserted 18,000/100,001 rows (18.0%)
+2026-06-04 16:50:12,849 - INFO -   Progress: Inserted 19,000/100,001 rows (19.0%)
+2026-06-04 16:50:12,946 - INFO -   Progress: Inserted 20,000/100,001 rows (20.0%)
+2026-06-04 16:50:13,047 - INFO -   Progress: Inserted 21,000/100,001 rows (21.0%)
+2026-06-04 16:50:13,144 - INFO -   Progress: Inserted 22,000/100,001 rows (22.0%)
+2026-06-04 16:50:13,249 - INFO -   Progress: Inserted 23,000/100,001 rows (23.0%)
+2026-06-04 16:50:13,350 - INFO -   Progress: Inserted 24,000/100,001 rows (24.0%)
+2026-06-04 16:50:13,447 - INFO -   Progress: Inserted 25,000/100,001 rows (25.0%)
+2026-06-04 16:50:13,531 - INFO -   Progress: Inserted 26,000/100,001 rows (26.0%)
+2026-06-04 16:50:13,617 - INFO -   Progress: Inserted 27,000/100,001 rows (27.0%)
+2026-06-04 16:50:13,717 - INFO -   Progress: Inserted 28,000/100,001 rows (28.0%)
+2026-06-04 16:50:13,806 - INFO -   Progress: Inserted 29,000/100,001 rows (29.0%)
+2026-06-04 16:50:13,888 - INFO -   Progress: Inserted 30,000/100,001 rows (30.0%)
+2026-06-04 16:50:13,975 - INFO -   Progress: Inserted 31,000/100,001 rows (31.0%)
+2026-06-04 16:50:14,058 - INFO -   Progress: Inserted 32,000/100,001 rows (32.0%)
+2026-06-04 16:50:14,151 - INFO -   Progress: Inserted 33,000/100,001 rows (33.0%)
+2026-06-04 16:50:14,238 - INFO -   Progress: Inserted 34,000/100,001 rows (34.0%)
+2026-06-04 16:50:14,317 - INFO -   Progress: Inserted 35,000/100,001 rows (35.0%)
+2026-06-04 16:50:14,406 - INFO -   Progress: Inserted 36,000/100,001 rows (36.0%)
+2026-06-04 16:50:14,494 - INFO -   Progress: Inserted 37,000/100,001 rows (37.0%)
+2026-06-04 16:50:14,588 - INFO -   Progress: Inserted 38,000/100,001 rows (38.0%)
+2026-06-04 16:50:14,676 - INFO -   Progress: Inserted 39,000/100,001 rows (39.0%)
+2026-06-04 16:50:14,773 - INFO -   Progress: Inserted 40,000/100,001 rows (40.0%)
+2026-06-04 16:50:14,869 - INFO -   Progress: Inserted 41,000/100,001 rows (41.0%)
+2026-06-04 16:50:14,956 - INFO -   Progress: Inserted 42,000/100,001 rows (42.0%)
+2026-06-04 16:50:15,052 - INFO -   Progress: Inserted 43,000/100,001 rows (43.0%)
+2026-06-04 16:50:15,150 - INFO -   Progress: Inserted 44,000/100,001 rows (44.0%)
+2026-06-04 16:50:15,250 - INFO -   Progress: Inserted 45,000/100,001 rows (45.0%)
+2026-06-04 16:50:15,336 - INFO -   Progress: Inserted 46,000/100,001 rows (46.0%)
+2026-06-04 16:50:15,421 - INFO -   Progress: Inserted 47,000/100,001 rows (47.0%)
+2026-06-04 16:50:15,511 - INFO -   Progress: Inserted 48,000/100,001 rows (48.0%)
+2026-06-04 16:50:15,760 - INFO -   Progress: Inserted 49,000/100,001 rows (49.0%)
+2026-06-04 16:50:15,962 - INFO -   Progress: Inserted 50,000/100,001 rows (50.0%)
+2026-06-04 16:50:16,087 - INFO -   Progress: Inserted 51,000/100,001 rows (51.0%)
+2026-06-04 16:50:16,231 - INFO -   Progress: Inserted 52,000/100,001 rows (52.0%)
+2026-06-04 16:50:16,348 - INFO -   Progress: Inserted 53,000/100,001 rows (53.0%)
+2026-06-04 16:50:16,444 - INFO -   Progress: Inserted 54,000/100,001 rows (54.0%)
+2026-06-04 16:50:16,517 - INFO -   Progress: Inserted 55,000/100,001 rows (55.0%)
+2026-06-04 16:50:16,633 - INFO -   Progress: Inserted 56,000/100,001 rows (56.0%)
+2026-06-04 16:50:16,824 - INFO -   Progress: Inserted 57,000/100,001 rows (57.0%)
+2026-06-04 16:50:16,892 - INFO -   Progress: Inserted 58,000/100,001 rows (58.0%)
+2026-06-04 16:50:16,959 - INFO -   Progress: Inserted 59,000/100,001 rows (59.0%)
+2026-06-04 16:50:17,090 - INFO -   Progress: Inserted 60,000/100,001 rows (60.0%)
+2026-06-04 16:50:17,183 - INFO -   Progress: Inserted 61,000/100,001 rows (61.0%)
+2026-06-04 16:50:17,245 - INFO -   Progress: Inserted 62,000/100,001 rows (62.0%)
+2026-06-04 16:50:17,308 - INFO -   Progress: Inserted 63,000/100,001 rows (63.0%)
+2026-06-04 16:50:17,375 - INFO -   Progress: Inserted 64,000/100,001 rows (64.0%)
+2026-06-04 16:50:17,438 - INFO -   Progress: Inserted 65,000/100,001 rows (65.0%)
+2026-06-04 16:50:17,498 - INFO -   Progress: Inserted 66,000/100,001 rows (66.0%)
+2026-06-04 16:50:17,558 - INFO -   Progress: Inserted 67,000/100,001 rows (67.0%)
+2026-06-04 16:50:17,618 - INFO -   Progress: Inserted 68,000/100,001 rows (68.0%)
+2026-06-04 16:50:17,702 - INFO -   Progress: Inserted 69,000/100,001 rows (69.0%)
+2026-06-04 16:50:17,813 - INFO -   Progress: Inserted 70,000/100,001 rows (70.0%)
+2026-06-04 16:50:17,880 - INFO -   Progress: Inserted 71,000/100,001 rows (71.0%)
+2026-06-04 16:50:17,939 - INFO -   Progress: Inserted 72,000/100,001 rows (72.0%)
+2026-06-04 16:50:17,999 - INFO -   Progress: Inserted 73,000/100,001 rows (73.0%)
+2026-06-04 16:50:18,059 - INFO -   Progress: Inserted 74,000/100,001 rows (74.0%)
+2026-06-04 16:50:18,118 - INFO -   Progress: Inserted 75,000/100,001 rows (75.0%)
+2026-06-04 16:50:18,178 - INFO -   Progress: Inserted 76,000/100,001 rows (76.0%)
+2026-06-04 16:50:18,242 - INFO -   Progress: Inserted 77,000/100,001 rows (77.0%)
+2026-06-04 16:50:18,301 - INFO -   Progress: Inserted 78,000/100,001 rows (78.0%)
+2026-06-04 16:50:18,365 - INFO -   Progress: Inserted 79,000/100,001 rows (79.0%)
+2026-06-04 16:50:18,425 - INFO -   Progress: Inserted 80,000/100,001 rows (80.0%)
+2026-06-04 16:50:18,569 - INFO -   Progress: Inserted 81,000/100,001 rows (81.0%)
+2026-06-04 16:50:18,698 - INFO -   Progress: Inserted 82,000/100,001 rows (82.0%)
+2026-06-04 16:50:18,833 - INFO -   Progress: Inserted 83,000/100,001 rows (83.0%)
+2026-06-04 16:50:18,980 - INFO -   Progress: Inserted 84,000/100,001 rows (84.0%)
+2026-06-04 16:50:19,060 - INFO -   Progress: Inserted 85,000/100,001 rows (85.0%)
+2026-06-04 16:50:19,123 - INFO -   Progress: Inserted 86,000/100,001 rows (86.0%)
+2026-06-04 16:50:19,191 - INFO -   Progress: Inserted 87,000/100,001 rows (87.0%)
+2026-06-04 16:50:19,255 - INFO -   Progress: Inserted 88,000/100,001 rows (88.0%)
+2026-06-04 16:50:19,385 - INFO -   Progress: Inserted 89,000/100,001 rows (89.0%)
+2026-06-04 16:50:19,491 - INFO -   Progress: Inserted 90,000/100,001 rows (90.0%)
+2026-06-04 16:50:19,552 - INFO -   Progress: Inserted 91,000/100,001 rows (91.0%)
+2026-06-04 16:50:19,618 - INFO -   Progress: Inserted 92,000/100,001 rows (92.0%)
+2026-06-04 16:50:19,692 - INFO -   Progress: Inserted 93,000/100,001 rows (93.0%)
+2026-06-04 16:50:19,753 - INFO -   Progress: Inserted 94,000/100,001 rows (94.0%)
+2026-06-04 16:50:19,875 - INFO -   Progress: Inserted 95,000/100,001 rows (95.0%)
+2026-06-04 16:50:20,026 - INFO -   Progress: Inserted 96,000/100,001 rows (96.0%)
+2026-06-04 16:50:20,156 - INFO -   Progress: Inserted 97,000/100,001 rows (97.0%)
+2026-06-04 16:50:20,219 - INFO -   Progress: Inserted 98,000/100,001 rows (98.0%)
+2026-06-04 16:50:20,284 - INFO -   Progress: Inserted 99,000/100,001 rows (99.0%)
+2026-06-04 16:50:20,345 - INFO -   Progress: Inserted 100,000/100,001 rows (100.0%)
+2026-06-04 16:50:20,349 - INFO -   Progress: Inserted 100,001/100,001 rows (100.0%)
+2026-06-04 16:50:20,349 - INFO - Verifying final row count...
+2026-06-04 16:50:20,406 - INFO - --------------------------------------------------------------------------------
+2026-06-04 16:50:20,407 - INFO - [SUCCESS] INGESTION COMPLETE: bronze.transactions_raw
+2026-06-04 16:50:20,407 - INFO -    Rows read from CSV: 100,001
+2026-06-04 16:50:20,407 - INFO -    Rows inserted: 100,001
+2026-06-04 16:50:20,408 - INFO -    Final DB count: 100,001
+2026-06-04 16:50:20,408 - INFO -    Duration: 10.71 seconds
+2026-06-04 16:50:20,409 - INFO -    Speed: 9334 rows/second
+2026-06-04 16:50:20,409 - INFO - ================================================================================
+2026-06-04 16:50:20,443 - INFO - 
+================================================================================
+2026-06-04 16:50:20,444 - INFO - INGESTION SUMMARY REPORT
+2026-06-04 16:50:20,444 - INFO - ================================================================================
+2026-06-04 16:50:20,444 - INFO - Total Duration: 12.21 seconds
+2026-06-04 16:50:20,444 - INFO - End Time: 2026-06-04 16:50:20
+2026-06-04 16:50:20,445 - INFO - --------------------------------------------------------------------------------
+2026-06-04 16:50:20,445 - INFO - [SUCCESS] bronze.accounts_raw: 14,000 rows
+2026-06-04 16:50:20,445 - INFO - [SUCCESS] bronze.customers_raw: 1,001 rows
+2026-06-04 16:50:20,445 - INFO - [SUCCESS] bronze.branches_raw: 4 rows
+2026-06-04 16:50:20,446 - INFO - [SUCCESS] bronze.transactions_raw: 100,001 rows
+2026-06-04 16:50:20,446 - INFO - --------------------------------------------------------------------------------
+2026-06-04 16:50:20,446 - INFO - Success Rate: 4/4 tables
+2026-06-04 16:50:20,447 - INFO - Total Rows Ingested: 115,006
+2026-06-04 16:50:20,447 - INFO - 
+----------------------------------------
+2026-06-04 16:50:20,447 - INFO - FINAL VERIFICATION (ALL TABLES):
+2026-06-04 16:50:20,447 - INFO - ----------------------------------------
+2026-06-04 16:50:20,483 - INFO -   bronze.accounts_raw: 14,000 rows
+2026-06-04 16:50:20,527 - INFO -   bronze.customers_raw: 1,001 rows
+2026-06-04 16:50:20,558 - INFO -   bronze.branches_raw: 4 rows
+2026-06-04 16:50:20,595 - INFO -   bronze.transactions_raw: 100,001 rows
+2026-06-04 16:50:20,597 - INFO - 
+Detailed summary saved to: D:\DATA-ENGINEERING CLASS\MyProjectDE\logs\summary_20260604_165020.txt
+2026-06-04 16:50:20,597 - INFO - ================================================================================
+2026-06-04 16:50:20,597 - INFO - DATA INGESTION PIPELINE COMPLETED
+2026-06-04 16:50:20,598 - INFO - ================================================================================

@@ -1,0 +1,12 @@
+2026-06-04 15:46:28.277719: Ingested 14000 records from accounts.csv into bronze.accounts_raw
+2026-06-04 15:46:28.327711: Ingested 1001 records from customers.csv into bronze.customers_raw
+2026-06-04 15:46:28.338827: Ingested 4 records from branches.csv into bronze.branches_raw
+2026-06-04 15:46:31.716255: Ingested 100001 records from transactions.csv into bronze.transactions_raw
+2026-06-04 15:47:58.200758: Ingested 14000 records from accounts.csv into bronze.accounts_raw
+2026-06-04 15:47:58.368112: Ingested 1001 records from customers.csv into bronze.customers_raw
+2026-06-04 15:47:58.378289: Ingested 4 records from branches.csv into bronze.branches_raw
+2026-06-04 15:48:16.778231: Ingested 100001 records from transactions.csv into bronze.transactions_raw
+2026-06-04 16:16:59.549040: Ingested 14000 records from accounts.csv into bronze.accounts_raw
+2026-06-04 16:17:02.637265: Ingested 1001 records from customers.csv into bronze.customers_raw
+2026-06-04 16:17:02.705062: Ingested 4 records from branches.csv into bronze.branches_raw
+2026-06-04 16:22:21.622650: Ingested 100001 records from transactions.csv into bronze.transactions_raw

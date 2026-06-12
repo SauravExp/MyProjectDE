@@ -1,0 +1,19 @@
+timestamp,table_name,source_file,rows_ingested,duration_seconds,status,file_size_mb
+2026-06-04 16:00:51.209138,bronze.accounts_raw,accounts.csv,0,1.72212,SUCCESS,0.7798643112182617
+2026-06-04 16:00:51.416376,bronze.customers_raw,customers.csv,0,0.188234,SUCCESS,0.1161184310913086
+2026-06-04 16:00:51.438974,bronze.branches_raw,branches.csv,0,0.014624,SUCCESS,0.00021266937255859375
+2026-06-04 16:01:05.916791,bronze.transactions_raw,transactions.csv,0,14.471817,SUCCESS,9.523749351501465
+2026-06-04 16:02:51.964748,bronze.accounts_raw,accounts.csv,0,1.723684,SUCCESS,0.7798643112182617
+2026-06-04 16:02:52.153426,bronze.customers_raw,customers.csv,0,0.181974,SUCCESS,0.1161184310913086
+2026-06-04 16:02:52.176512,bronze.branches_raw,branches.csv,0,0.016981,SUCCESS,0.00021266937255859375
+2026-06-04 16:03:09.101291,bronze.transactions_raw,transactions.csv,0,16.919857,SUCCESS,9.523749351501465
+2026-06-04 16:44:46.614574,bronze.accounts_raw,accounts.csv,14000,14000,0,14000,39.74598,SUCCESS
+2026-06-04 16:44:50.795190,bronze.customers_raw,customers.csv,1001,1001,0,1001,4.124855,SUCCESS
+2026-06-04 16:44:50.908614,bronze.branches_raw,branches.csv,4,4,0,4,0.066852,SUCCESS
+2026-06-04 16:48:05.704800,bronze.accounts_raw,accounts.csv,14000,14000,0,14000,38.787589,SUCCESS
+2026-06-04 16:48:09.790011,bronze.customers_raw,customers.csv,1001,1001,0,1001,4.041603,SUCCESS
+2026-06-04 16:48:09.894451,bronze.branches_raw,branches.csv,4,4,0,4,0.06863,SUCCESS
+2026-06-04 16:50:09.185626,bronze.accounts_raw,accounts.csv,14000,14000,14000,0.949421,SUCCESS
+2026-06-04 16:50:09.449215,bronze.customers_raw,customers.csv,1001,1001,1001,0.206991,SUCCESS
+2026-06-04 16:50:09.595303,bronze.branches_raw,branches.csv,4,4,4,0.084016,SUCCESS
+2026-06-04 16:50:20.349996,bronze.transactions_raw,transactions.csv,100001,100001,100001,10.714165,SUCCESS
